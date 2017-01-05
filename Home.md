@@ -1,6 +1,16 @@
 Welcome to the ITC134 wiki!
 
-Operating Systems 
+**Operating Systems **
 
 [[File Systems]]
+
+[[Processes]]
+
+[[Permissions]]
+
+[[Network]]
+
+[[Resources]]
+
+[[abstractions]]
 
