@@ -26,9 +26,9 @@ Cntrl c
 *SU= superuser
 
 
-**! DEV TOOLS **
-shows you cpu usage 
-process list
+****! DEV TOOLS (Developer Tools) ****
+*shows you cpu usage 
+*process list
 
 
 
