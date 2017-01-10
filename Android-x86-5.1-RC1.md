@@ -1,8 +1,23 @@
-* 
+* Terminal Emulator 
 
 * top = processes... Q= exit or cntrl q
 Cntrl c
 
 * k= kernel 
 
-* 
+* ls...ls -l
+
+* rwx       rwx      rwx
+  owner     group    nobody/friends 
+
+  root      root
+
+* D= directory = container for files that you have 
+"able to change into it"
+
+* L= link = // don't worry about yet 
+
+* cd /etc
+
+*history= will show you every command you used!!!*
+
