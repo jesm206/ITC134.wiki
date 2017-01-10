@@ -1,4 +1,4 @@
-* Terminal Emulator 
+****Terminal Emulator ****
 
 * top = processes... Q= exit or cntrl q
 Cntrl c
@@ -19,5 +19,17 @@ Cntrl c
 
 * cd /etc
 
-*history= will show you every command you used!!!*
+*history = will show you every command you used!!!*
+*Exit = exit 
+*whoiam= no spaces! everything in linux is lowercase!!! shows you user
+*SU= superuser
+
+
+**! DEV TOOLS **
+shows you cpu usage 
+process list
+
+
+
+
 
