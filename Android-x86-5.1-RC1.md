@@ -8,9 +8,10 @@ Cntrl c
 * ls...ls -l
 
 * rwx       rwx      rwx
-  owner     group    nobody/friends 
+  owner     group    nobody/everyone
 
-  root      root
+  rw        r        r
+  root      root     anyone/everyone
 
 * D= directory = container for files that you have 
 "able to change into it"
