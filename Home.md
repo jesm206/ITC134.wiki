@@ -14,5 +14,5 @@ Welcome to the ITC134 wiki!
 
 [[abstractions]]
 
-[[Android X86 5.1 (lollipop)]]
+[[Android X86 5.1 RC (lollipop)]]
 
