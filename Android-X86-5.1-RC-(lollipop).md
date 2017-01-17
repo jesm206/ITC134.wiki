@@ -12,4 +12,4 @@ steps you used to spin up your Android machine and configure in VMware.
 
 *Download file into personal USB flash drive 
 
-*Boot 
+*Android x86 5.1 now available via VMware on windows 10 operating system!
