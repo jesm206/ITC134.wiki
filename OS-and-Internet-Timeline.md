@@ -1,7 +1,6 @@
 **History of Operating Systems**
 
-* main frames w punch card
-
+Main frames w punch card
 Main frames no os  
 
 1948 Victoria Manchester automatic digital machine 
