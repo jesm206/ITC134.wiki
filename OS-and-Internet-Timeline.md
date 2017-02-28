@@ -1,4 +1,4 @@
-History of Operating Systems
+**History of Operating Systems**
 
 * main frames w punch card
 
@@ -25,7 +25,7 @@ Copy delete
 
 2017 touch screen social media notifications 
 
-History of internet 
+**History of internet**
 
 1957 one task match processing 
 Time sharing 
