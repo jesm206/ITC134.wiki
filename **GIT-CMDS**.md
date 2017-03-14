@@ -20,6 +20,11 @@ git hub name = jesm206
 
 git hub password = Jes98902
 
+**final review**
+linux cmd
+who = list users 
+
+
 
 
 
