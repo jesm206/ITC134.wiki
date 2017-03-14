@@ -27,5 +27,6 @@ who = list users
 pkill -u "username" = kills user
 
 
-
-
+windows trouble shooting!
+disk = 
+programs and features = uninstall 
