@@ -24,6 +24,7 @@ git hub password = Jes98902
 linux cmd
 who = list users 
 
+pkill -u "username" = kills user
 
 
 
